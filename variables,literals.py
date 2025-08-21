@@ -1,0 +1,5 @@
+print("name:fredine")
+print ("age:18")
+print("favorite food:pizza")
+print("dream job:CEO")
+print ("hobby:jewelry making")
